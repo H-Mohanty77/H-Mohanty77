@@ -88,7 +88,7 @@ An interactive dashboard that analyses airline-related tweets to explore custome
 
 ## 📚 Currently Learning
 
-- 🐍 **Python for Data Analysis** — Pandas, data cleaning, and exploratory data analysis
+- 🐍 **Python for Data Analysis** - Pandas, data cleaning, and exploratory data analysis
 - 🗄️ **SQL & Database Management** — Queries, joins, aggregations, and PostgreSQL
 - 📊 **Business Intelligence** — Excel analysis, KPI tracking, and Power BI
 - 📈 **Statistics & Predictive Analytics** — Regression, hypothesis testing, and model evaluation
